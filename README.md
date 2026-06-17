@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Vihari 👋  
+Data Engineer | Distributed Pipelines | Cloud Warehouses | Databricks | Airflow
 
-<!--
-**viharidasari/viharidasari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build scalable data platforms, distributed ETL/ELT pipelines, and cloud‑native analytics systems across AWS and Azure.
 
-Here are some ideas to get you started:
+### 🔧 Core Skills
+- Python, SQL, PySpark  
+- Airflow, dbt‑style modeling  
+- Databricks, Spark, Delta Lake  
+- AWS S3, Azure ADLS, Cloud Warehouses  
+- CI/CD, data quality, governance  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Connect
+LinkedIn: www.linkedin.com/in/bv-dasari-7b4365226
